@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/backend/" />
+  <Folder Name="/src/mobile/">
+    <Project Path="src/mobile/ShoppingList.App/ShoppingList.App.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project>
+  </Folder>
+  <Folder Name="/src/shared/" />
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/backend/" />
+  <Folder Name="/tests/mobile/" />
+</Solution>
